@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compare My Build - Privacy Policy</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.6; color: #333; }
+    h1 { color: #1a1a2e; } h2 { color: #16213e; margin-top: 30px; }
+    .date { color: #666; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="date">Last updated: March 31, 2026</p>
+
+  <h2>1. Introduction</h2>
+  <p>Compare My Build ("the App") is a speed test and community showcase application. This Privacy Policy explains how we collect, use, and protect your information.</p>
+
+  <h2>2. Information We Collect</h2>
+  <p><strong>Location Data:</strong> We collect GPS location data only during active speed tests to calculate speed, distance, and route. Location tracking stops when you end a test.</p>
+  <p><strong>Account Information:</strong> If you sign in with Google, we receive your name, email, and profile picture from Google.</p>
+  <p><strong>Speed Test Data:</strong> Vehicle type, speed measurements, distance, duration, and optional driver/vehicle names you provide.</p>
+  <p><strong>Photos:</strong> If you upload a vehicle photo, it is stored with your test data.</p>
+
+  <h2>3. How We Use Your Information</h2>
+  <ul>
+    <li>Display speed test results and personal bests</li>
+    <li>Show your entries on the community leaderboard</li>
+    <li>Generate speed test replay videos</li>
+    <li>Improve app performance and features</li>
+  </ul>
+
+  <h2>4. Data Sharing</h2>
+  <p>We do not sell your personal information. Leaderboard entries (vehicle type, speed, and optional display name) are visible to other users. We use Google AdMob for advertising, which may collect device identifiers for ad personalization.</p>
+
+  <h2>5. Data Storage & Security</h2>
+  <p>Your data is stored securely on our servers. We use industry-standard encryption for data in transit. You can delete your account and associated data by contacting us.</p>
+
+  <h2>6. Third-Party Services</h2>
+  <ul>
+    <li><strong>Google Sign-In:</strong> For authentication. Subject to <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
+    <li><strong>Google AdMob:</strong> For displaying advertisements. Subject to <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
+  </ul>
+
+  <h2>7. Children's Privacy</h2>
+  <p>The App is not intended for children under 13. We do not knowingly collect data from children.</p>
+
+  <h2>8. Your Rights</h2>
+  <p>You can request access to, correction of, or deletion of your personal data by contacting us.</p>
+
+  <h2>9. Changes to This Policy</h2>
+  <p>We may update this policy from time to time. Changes will be posted within the App.</p>
+
+  <h2>10. Contact</h2>
+  <p>For questions about this Privacy Policy, contact us at: <strong>speedtestmybuild@gmail.com</strong></p>
+</body>
+</html>
