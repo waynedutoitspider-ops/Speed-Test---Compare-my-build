@@ -1,0 +1,39 @@
+
+Account & Data Deletion — Compare My Build
+Developer: iDIYed
+App: Speed Test - Compare My Build
+Contact: speedtestmybuild@gmail.com
+
+How to Delete Your Account
+You can permanently delete your account and all associated data directly from the app. Follow these steps:
+
+Open the Compare My Build app on your device
+Sign in to your account using Google Sign-In (if not already signed in)
+Tap the "Settings" tab at the bottom of the screen
+Scroll down to the Danger Zone section
+Tap "Delete Account"
+Confirm deletion — you will be asked to confirm twice to prevent accidental deletion
+Your account and all data will be permanently deleted immediately
+You will be signed out and returned to the app's welcome screen.
+
+What Data Is Deleted
+When you delete your account, the following data is permanently and immediately removed from our servers:
+
+Data Type	Action
+Account profile (name, email, profile photo)	Deleted immediately
+All speed test results (speeds, distances, durations, GPS routes)	Deleted immediately
+Generated speed test videos	Deleted immediately
+Vehicle builds and photos	Deleted immediately
+Creator profile (bio, social links)	Deleted immediately
+All active sessions	Deleted immediately
+What Data Is Retained
+Data Type	Retention
+Anonymized leaderboard entries	Your name is removed; the score may remain as "Anonymous" on public leaderboards
+Aggregated analytics (non-personal, e.g. total app usage counts)	Retained indefinitely — cannot be linked back to you
+No personal data is retained after account deletion.
+
+Additional Information
+Account deletion is permanent and irreversible. There is no recovery period.
+If you used Google Sign-In, deleting your Compare My Build account does not affect your Google account.
+Locally stored data on your device (e.g. guest mode test history) is also cleared upon deletion.
+To request deletion without app access, email us at speedtestmybuild@gmail.com with the subject line "Account Deletion Request" and include the email address associated with your account. We will process your request within 3 business days.
